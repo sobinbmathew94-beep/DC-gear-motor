@@ -1,0 +1,22 @@
+// Define the pin connected to the motor
+const int motorPin = 2;
+
+void setup() {
+  // Set the motor pin as an output
+  pinMode(motorPin, OUTPUT);
+}
+
+void loop() {
+  // Turn the motor ON (Full Speed)
+  digitalWrite(motorPin, HIGH);
+  
+  // Wait for 2 seconds
+  delay(2000);
+  
+  // Turn the motor OFF
+  digitalWrite(motorPin, LOW);
+  
+  // Wait for 1 second before repeating
+  delay(1000);
+}
+
